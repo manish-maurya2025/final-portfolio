@@ -1,0 +1,377 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f4f4;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#111;
+color:white;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+}
+
+.nav-links li{
+margin:10px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+}
+
+.menu{
+display:none;
+cursor:pointer;
+}
+
+.dark-btn{
+background:none;
+border:none;
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:#222;
+color:white;
+text-align:center;
+}
+
+.hero span{
+color:#00adb5;
+}
+ .btn {
+ padding: 12px;
+background: #1e2167;
+color: #191f36;
+border: 2px solid#1e2167;
+border-radius: 6px;
+font-size: 1rem;
+
+cursor: pointer;
+border-radius: 4rem;
+box-shadow: 0 0 1rem var(--main-color);
+color: var(--bg-color);
+text-decoration: none;
+ }
+/* .btn{
+padding:8px 15px;
+background:#3c00b5;
+color:white;
+text-decoration:none;
+margin-top:10px;
+} */
+
+/* Sections */
+
+section{
+padding:30px 20px;
+text-align:center;
+}
+
+/* Skills */
+
+.skill{
+max-width:400px;
+margin:auto;
+text-align:left;
+}
+
+.bar{
+background:#ddd;
+height:10px;
+margin-bottom:20px;
+}
+
+.bar span{
+display:block;
+height:10px;
+background:#00adb5;
+}
+
+/* Projects */
+
+.projects{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:10px;
+width:250px;
+box-shadow:0 0 10px gray;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+/* Contact */
+
+form{
+display:flex;
+flex-direction:column;
+max-width:400px;
+margin:auto;
+}
+
+input,textarea{
+margin:10px;
+padding:10px;
+}
+
+button{
+padding:10px;
+background:#00adb5;
+border:none;
+color:white;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+#contact a {
+    color: #7f7cdd;
+    text-decoration: none;
+    transition: 0.3s;
+}
+div.footer-right {
+    text-align: center;
+    color: rgb(201, 191, 191);
+    background-color: rgb(64, 58, 70);
+}
+/* #status{
+margin-top:10px;
+font-weight:bold;
+color:green;
+}
+#status.error{
+color:red;
+} */
+/* Dark Mode */
+
+.dark{
+background:black;
+color:white;
+}
+.profile img{
+
+width:150px;
+height:190px;
+
+border-radius:50%;
+
+border:3px solid white;
+
+margin-bottom:20px;
+
+object-fit:cover;
+
+}
+.profile img{
+transition:0.3s;
+}
+
+.profile img:hover{
+transform:scale(1.1);
+}
+.social-icons {
+margin-top: 20px;
+}
+.social-icons a {
+margin: 0 10px;
+font-size: 22px;
+color: #9c27b0;
+transition: 0.3s;
+}
+.social-icons a:hover {
+color: white;
+transform: scale(1.2);
+ }
+ /* GitHub Section */
+#github{
+    background: #f4f6f9;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Heading */
+#github h2{
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+#github p{
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Button Style */
+#github .btn{
+    display: inline-block;
+    padding: 12px 25px;
+    background: #24292e;   /* GitHub color */
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+#github .btn:hover{
+    background: #0366d6;
+    transform: scale(1.05);
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+    #github h2{
+        font-size: 26px;
+    }
+
+    #github p{
+        font-size: 16px;
+    }
+
+    #github .btn{
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+flex-direction:column;
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.menu{
+display:block;
+}
+
+.projects{
+flex-direction:column;
+align-items:center;
+}
+
+}
+/* Certificate Section */
+#certificate{
+    padding: 60px 20px;
+    background: #f9fafc;
+    text-align: center;
+}
+
+#certificate h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+#certificate p{
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* Certificate Container */
+.certificate-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Certificate Card */
+.certificate-card{
+    background: white;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.certificate-card:hover{
+    transform: translateY(-5px);
+}
+
+/* Certificate Image */
+.certificate-card img{
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Certificate Title */
+.certificate-card h3{
+    margin-top: 10px;
+    font-size: 18px;
+}
+#internship{
+padding:60px 20px;
+text-align:center;
+background:white;
+}
+
+.internship-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.internship-card{
+width:280px;
+background:#f4f6f9;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.internship-card:hover{
+transform:translateY(-5px);
+}
